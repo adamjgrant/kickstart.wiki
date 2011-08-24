@@ -1,4 +1,4 @@
-This is a list of browsers and OS on which Blueprint CSS has been / should be tested:
+Browser Support:
 
 |_. OS |_. BROWSER |_. BROWSER VERSION. |_. SUPPORTED  |
 | Windows | Internet Explorer | 9 | ✓ |
