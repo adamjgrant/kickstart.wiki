@@ -31,7 +31,7 @@ Tentative roadmap with no specific dates attached yet:
     </tr>
     <tr>
       <td>1.5</td>
-      <td>Adding media-queries</td>
+      <td>Media queries and responsive design</td>
     </tr>
   </tbody>
 </table>
