@@ -36,4 +36,4 @@ Tentative roadmap with no specific dates attached yet:
   </tbody>
 </table>
 
-We'd love to hear feedback on this outlook to see if our priorities line up with your own. Our goal is to move fast, but not at the expensive of stability. For feedback on this roadmap, please see our Google Groups mailing list and reply there.
+We'd love to hear feedback on this outlook to see if our priorities line up with your own. Our goal is to move fast, but not at the expense of stability. For feedback on this roadmap, please see our Google Groups mailing list and reply there.
