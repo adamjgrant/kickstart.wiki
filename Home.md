@@ -3,7 +3,7 @@ It includes base CSS and HTML for typography, forms, buttons, tables, grids, nav
 
  + **Docs** Coming soon!
  + [[Browser Compatibility]]
- + [[License]]
  + [[Roadmap]]
+ + [[License]]
 
 For more info, be sure to checkout out the official style guide for bootstrap [http://twitter.github.com/bootstrap]().
