@@ -5,7 +5,7 @@ Tentative roadmap with no specific dates attached yet:
 | 1.1.1 | Grid system and button refactor, misc GitHub issues |
 | 1.1.2 | dropdown menus for ul.tabs, redesign alerts |
 | 1.1.3 | HTML5 rewrite |
-| 1.2.0 | Comprehensive docs and examples, adding example JS support for modals/popovers/etc|
+| 1.2.0 | Comprehensive docs and examples |
 | 1.3.0 | Media queries and responsive design |
 
 We'd love to hear feedback on this outlook to see if our priorities line up with your own. Our goal is to move fast, but not at the expense of stability. For feedback on this roadmap, please see our Google Groups mailing list and reply there.
