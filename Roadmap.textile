@@ -8,4 +8,4 @@ Tentative roadmap with no specific dates attached yet:
 | 1.2.0 | Comprehensive docs and examples |
 | 1.3.0 | Media queries and responsive design |
 
-We'd love to hear feedback on this outlook to see if our priorities line up with your own. Our goal is to move fast, but not at the expense of stability. For feedback on this roadmap, please see our Google Groups mailing list and reply there.
+We'd love to hear feedback on this outlook to see if our priorities line up with your own. Our goal is to move fast, but not at the expense of stability. For feedback on this roadmap, "please see our Google Groups mailing list":http://groups.google.com/group/twitter-bootstrap and reply there.
