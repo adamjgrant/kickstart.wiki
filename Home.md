@@ -4,6 +4,7 @@ It includes base CSS and HTML for typography, forms, buttons, tables, grids, nav
  + **Docs** Coming soon!
  + [[Forks, Plugins, and Packages]]
  + [[Browser Compatibility]]
+ + [[Changelog]]
  + [[Roadmap]]
  + [[License]]
 
