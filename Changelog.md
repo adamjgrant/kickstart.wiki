@@ -5,11 +5,13 @@
 - Removed the fixed .span1-16 classes in favor of CSS-style regex for column styles in the grid
 - Added .one-third and .two-thirds to the grid system
 - Fixed bug in disabled buttons where they received :active styles
-- Brought back gradients to IE7-9
+- Brought back gradients to IE7-9, but removed rounded corners in IE9 to prevent background bleed
 
 ### v1.1.1
+- 
 
 ### v1.1.0
+- 
 
 ### v1.0.0
 - Initial release
