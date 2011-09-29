@@ -1,2 +1,3 @@
 + [express-messages-bootstrap](https://github.com/JasonGiedymin/express-messages-bootstrap) - provides flash notification rendering compatible with Bootstrap CSS for Express (Node.js). This module is based on TJ Holowaychuk's express-messages.
 + [sass-twitter-bootstrap](https://github.com/jlong/sass-twitter-bootstrap) - A port of the core less lib to sass!
++ [bootstrap-xtra](http://lightglitch.github.com/bootstrap-xtra/) - bootstrap with button icon plugins
