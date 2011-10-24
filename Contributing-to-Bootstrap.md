@@ -12,6 +12,13 @@ Recommendations and requirements for how to best contribute to Bootstrap. We str
 - Try to share which browsers your code has been tested in before submitting a pull request
 
 ### Coding standards: HTML
+- Two spaces for indentation, never tabs
 - Double quotes only, never single quotes
 - Always use proper indentation
 - Use tags and elements appropriate for an HTML5 doctype (e.g., self-closing tags)
+
+### Coding standards: CSS
+- Multiple-line approach (one property and value per line)
+- Always a space after a property's colon (.e.g, `display: block;` and not `display:block;`)
+- End all lines with a semi-colon
+- For multiple, comma-separated selectors, place each selector on it's own line
