@@ -2,4 +2,4 @@
 + [sass-twitter-bootstrap](https://github.com/jlong/sass-twitter-bootstrap) - A port of the core less lib to sass!
 + [bootstrap-xtra](http://lightglitch.github.com/bootstrap-xtra/) - Bootstrap with button icon plugins
 + [Bootbox](http://makeusabrew.github.com/bootbox/demo/) - Extension of Bootstrap modals with common use cases
-+ [bootstrap-forms](https://github.com/sethvargo/bootstrap-forms) - Bootstrap Forms makes Twitter's Bootstrap on Rails easy!
++ [bootstrap-forms](https://github.com/sethvargo/bootstrap_forms) - Bootstrap Forms makes Twitter's Bootstrap on Rails easy!
