@@ -3,7 +3,6 @@ Recommendations and requirements for how to best contribute to Bootstrap. We str
 ### Key branches
 - `master` is the latest, deployed version
 - `2.0-wip` is the official branch for the next major, non-backwards-compatible version
-- `dev` is the ongoing branch for the next minor point release (e.g., 1.**4** or 1.**5**)
 
 ### Pull requests
 - CSS changes must be done in .less files first, never just the compiled files
