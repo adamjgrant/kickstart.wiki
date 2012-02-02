@@ -1,3 +1,6 @@
+## v2.0.0
+Complete rewrite of the library. For full details, head to the upgrading doc at http://twitter.github.com/bootstrap/upgrading.html.
+
 ## v1.4.0
 ### Key bug fixes and changes
 - **Updated tables** to make no border the default and add options for condensed and bordered versions
