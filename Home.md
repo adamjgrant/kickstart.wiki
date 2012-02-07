@@ -1,7 +1,5 @@
-**Bootstrap** is a toolkit from Twitter designed to kickstart development of webapps and sites.
-It includes base CSS and HTML for typography, forms, buttons, tables, grids, navigation, and more.
+**Bootstrap** is a front-end toolkit from Twitter designed to kickstart development of webapps and sites, featuring simple and flexible HTML, CSS, and Javascript for popular user interface components and interactions.
 
- + **Docs** Coming soon!
  + [[Contributing to Bootstrap]]
  + [[Forks, Plugins, and Packages]]
  + [[Browser Compatibility]]
@@ -9,4 +7,4 @@ It includes base CSS and HTML for typography, forms, buttons, tables, grids, nav
  + [[Roadmap]]
  + [[License]]
 
-For more info, be sure to checkout out the official style guide for bootstrap [http://twitter.github.com/bootstrap]().
+For more info, be sure to checkout out the official documentation for bootstrap [http://twitter.github.com/bootstrap]().
