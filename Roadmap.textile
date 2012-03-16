@@ -1,14 +1,9 @@
-Tentative roadmap with no specific dates attached yet shown below. For more up-to-date information on release dates for these versions, please refer to "the Issues Milestones":https://github.com/twitter/bootstrap/issues/milestones.
+For information on milestones, please refer here:https://github.com/ajkochanowicz/kickstrap/issues/milestones.
 
 |_. VERSION |_. DESCRIPTION |
-| 2.2.0 | Refactor and add subnav, add Growl notifications, bugfixes |
-| 2.1.0 | Massive bugfix and refinements after initial 2.0 release |
-| 2.0.0 | Responsive stylesheet, docs overhaul, new components, etc |
-| 1.5.0 | _Previously "HTML5 rewrite". Dropped from roadmap as more HTML5 features will come with 2.0._ |
-| 1.4.0 | Bugfix mania and dropdown buttons |
-| 1.3.0 | Comprehensive docs, js, and examples |
-| 1.2.0 | Dropdown menus for ul.tabs, misc GitHub issues |
-| 1.1.1 | Grid system simplified, buttons and alerts refactored, misc GitHub issues |
-| 1.1.0 | Current shipped version, adding IE7+ support everywhere |
-
-We'd love to hear feedback on this outlook to see if our priorities line up with your own. Our goal is to move fast, but not at the expense of stability. For feedback on this roadmap, "please see our Google Groups mailing list":http://groups.google.com/group/twitter-bootstrap and reply there.
+| 1.0.0 | First release recommended for production
+* Bug fixes from 0.9 |
+| 0.9.0 | Notice, 0.9.0 will be released as a developer preview. Not recommended for production. 
+* Makefile customized to compile Kickstrap
+* All the plain css files users not compressing with less need to run kickstrap and switch themes.
+* Complete documetation |
