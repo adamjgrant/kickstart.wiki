@@ -1,4 +1,5 @@
-For information on milestones, please refer here:https://github.com/ajkochanowicz/kickstrap/issues/milestones.
+For information on milestones, please refer here:
+https://github.com/ajkochanowicz/kickstrap/issues/milestones.
 
 |_. VERSION |_. DESCRIPTION |
 | 1.0.0 | First release recommended for production
