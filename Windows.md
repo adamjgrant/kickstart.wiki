@@ -6,6 +6,6 @@
 
 Huge thanks goes to [Duncan Smart](https://github.com/duncansmart/less.js-windows) for making this less compilation possible.
 
-Some cool solutions for .NET/Visual Studio devs here: http://blog.dotsmart.net/2010/11/26/running-the-less-js-command-line-compiler-on-windows/ (See bottom of page)
+For .NET devs, try Chirpy: http://chirpy.codeplex.com/
 
 If you get an error that says "'eval' is null or not an object," in the /less folder of Kickstrap, open `mixins.less` and [make this edit](https://github.com/cloudhead/less.js/issues/741#issuecomment-5650138). You only have to do this once.
