@@ -1,4 +1,4 @@
-# Compiling on Windows is very easy.
+<h2>Requires Kickstrap 0.9.1 +</h2>
 
 2. Open Command Prompt from your accessories folder.
 3. Type "cd" a space, and the path to your extras/win/ folder in Kickstrap. For example, if my Kickstap folder is on my desktop, I'd type `cd Desktop/kickstrap/extras/win`.
