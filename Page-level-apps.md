@@ -10,4 +10,6 @@ However, the @appList is immediately converted to a JavaScript array anyway. Why
 
 This can be done as such:
 
-`<script type="text/kickstrap">@appList: "chosen, pinesnotify, knockoutjs";</script>`
+    <script type="text/kickstrap">
+        @appList: "chosen, pinesnotify, knockoutjs";
+    </script>
