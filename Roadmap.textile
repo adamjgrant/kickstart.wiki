@@ -12,7 +12,7 @@ https://github.com/ajkochanowicz/kickstrap/issues/milestones.
 * All the plain css files users not compressing with less need to run kickstrap and switch themes.
 * Complete documetation |
 
-# Loose-coupling
+h1. Loose-coupling
 
 (Wikipedia) In computing and systems design a loosely coupled system is one in which each of its components has, or makes use of, little or no knowledge of the definitions of other separate components.
 
