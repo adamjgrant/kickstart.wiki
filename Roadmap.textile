@@ -1,5 +1,5 @@
 |_. VERSION |_. DESCRIPTION |
-| 2.0.0 | Deprecation of .ks in favor of package.json |
+| 2.0.0 | Deprecation of .ks in favor of [[package.json]] |
 | 1.2.0 | Bug fixes, loose-coupling (see below table) |
 | 1.1.0 | Public beta release |
 | 1.0.0 | First release recommended for production
