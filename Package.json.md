@@ -45,3 +45,5 @@ It would make sense to define resources in way that does not break compatibility
     }
 
 Kickstrap can now look for the `triage` object. If it does not exist, it will use `main` instead. This offers the possibility for projects including package.json to accidentally work! If not, the author can simply add the triage object to package.json.
+
+In its first attempt, Kickstrap will likely continue to be limited to only two tiers...required and dependent. However, switching to package.json as early as possible means app developers can start writing future-proofed apps before that functionality is available.
