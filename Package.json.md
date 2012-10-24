@@ -1,6 +1,6 @@
 Config.ks will eventually be deprecated in favor of the more universal, json formatted convention for package management, package.json
 
-We'll closely be following projects like Bower and Ender.js to maintain consistency.
+We'll closely be following projects like Bower Ender, and Require.js to maintain consistency.
 
 Currently, config.ks offers just two lines of resources for any package, "required" and "dependent." This simply means any dependent resources should wait until the required resources have loaded first.
 
@@ -45,5 +45,9 @@ It would make sense to define resources in way that does not break compatibility
     }
 
 Kickstrap can now look for the `triage` object. If it does not exist, it will use `main` instead. This offers the possibility for projects including package.json to accidentally work! If not, the author can simply add the triage object to package.json.
+
+or...
+
+It appears require.js is the closest thing to what kickstrap.js is trying to do, and it may make more sense to just use the thing. More on that later.
 
 In its first attempt, Kickstrap will likely continue to be limited to only two tiers...required and dependent. However, switching to package.json as early as possible means app developers can start writing future-proofed apps before that functionality is available.
